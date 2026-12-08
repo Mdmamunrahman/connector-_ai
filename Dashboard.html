@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dashboard — connector.ai</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="navbar">
+    <a href="index.html" class="logo">connector<span>.ai</span></a>
+    <a href="index.html" class="btn-secondary">Home</a>
+  </header>
+
+  <main class="dash-container">
+    <!-- Step 1: Login -->
+    <section class="panel">
+      <h2>Step 1: User Login</h2>
+      <p class="stat-label">Enter your name or email to start a session.</p>
+      <div class="form-row">
+        <input
+          type="text"
+          id="userInput"
+          class="input"
+          placeholder="e.g. Mamun or user@example.com"
+        />
+        <button type="button" id="loginBtn" class="btn-primary">Login</button>
+        <button type="button" id="logoutBtn" class="btn-secondary">Reset</button>
+      </div>
+      <p id="authStatus" class="status-text">Status: Guest (Not logged in)</p>
+    </section>
+
+    <!-- Step 2: Permission & Data Connect -->
+    <section class="panel">
+      <h2>Step 2: Account Permission & Data Connect</h2>
+      <p class="stat-label">
+        Allow demo account access, upload a .csv file (columns: Source, Value), or edit rows below.
+      </p>
+
+      <div class="form-row">
+        <button type="button" id="demoBtn" class="btn-primary">
+          Allow Demo Main Account
+        </button>
+        <button type="button" id="analyzeBtn" class="btn-secondary">
+          Generate Report
+        </button>
+      </div>
+
+      <label for="csvFileInput" class="file-label">Upload CSV File:</label>
+      <input type="file" id="csvFileInput" accept=".csv,text/csv" class="file-input" />
+
+      <label for="csvTextarea" class="file-label">CSV Data (Source,Value):</label>
+      <textarea id="csvTextarea" class="textarea"></textarea>
+
+      <p id="dataStatus" class="status-text">Ready to load data.</p>
+    </section>
+
+    <!-- Step 3: Report & AI Summary -->
+    <section class="panel">
+      <h2>Step 3: Analytics & AI Summary</h2>
+
+      <div class="stats-grid">
+        <div class="stat-box">
+          <div class="stat-label">Total Value</div>
+          <div id="totalValue" class="stat-value">0</div>
+        </div>
+        <div class="stat-box">
+          <div class="stat-label">Average Value</div>
+          <div id="avgValue" class="stat-value">0</div>
+        </div>
+        <div class="stat-box">
+          <div class="stat-label">Top Source</div>
+          <div id="topSource" class="stat-value">—</div>
+        </div>
+      </div>
+
+      <div id="aiSummary" class="insight-box">
+        Click "Allow Demo Main Account" or "Generate Report" to see insights.
+      </div>
+
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Source</th>
+              <th>Value</th>
+            </tr>
+          </thead>
+          <tbody id="dataTableBody">
+            <tr>
+              <td colspan="2">No rows loaded yet.</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>© 2026 connector.ai — Sponsored Free Tier</p>
+  </footer>
+
+  <script src="js/app.js"></script>
+</body>
+  </html>
+  
