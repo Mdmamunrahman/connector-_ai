@@ -1,0 +1,271 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+body {
+  background-color: #0b1020;
+  color: #f1f5f9;
+  line-height: 1.6;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 14px 20px;
+  border-bottom: 1px solid #1e293b;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background-color: rgba(11, 16, 32, 0.96);
+}
+
+.logo {
+  text-decoration: none;
+  color: #f8fafc;
+  font-size: 1.35rem;
+  font-weight: 800;
+  letter-spacing: -0.4px;
+}
+
+.logo span {
+  color: #38bdf8;
+}
+
+.hero {
+  padding: 52px 20px 36px;
+  text-align: center;
+  max-width: 760px;
+  margin: 0 auto;
+}
+
+.badge {
+  display: inline-block;
+  background-color: rgba(56, 189, 248, 0.14);
+  color: #38bdf8;
+  border: 1px solid rgba(56, 189, 248, 0.3);
+  padding: 5px 12px;
+  border-radius: 999px;
+  font-size: 0.82rem;
+  font-weight: 600;
+  margin-bottom: 14px;
+}
+
+.hero h1 {
+  font-size: 2rem;
+  line-height: 1.22;
+  margin-bottom: 14px;
+}
+
+.hero p {
+  color: #94a3b8;
+  margin-bottom: 24px;
+  font-size: 1rem;
+}
+
+.cta-group {
+  display: flex;
+  gap: 12px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.btn-primary,
+.btn-secondary {
+  display: inline-block;
+  text-decoration: none;
+  border: none;
+  cursor: pointer;
+  padding: 11px 18px;
+  border-radius: 10px;
+  font-weight: 600;
+  font-size: 0.95rem;
+  transition: opacity 0.2s ease;
+}
+
+.btn-primary:hover,
+.btn-secondary:hover {
+  opacity: 0.9;
+}
+
+.btn-primary {
+  background-color: #38bdf8;
+  color: #07111f;
+}
+
+.btn-secondary {
+  background-color: transparent;
+  border: 1px solid #334155;
+  color: #e2e8f0;
+}
+
+.section {
+  max-width: 960px;
+  margin: 16px auto;
+  padding: 16px 20px;
+}
+
+.section h2 {
+  text-align: center;
+  margin-bottom: 18px;
+  font-size: 1.45rem;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 16px;
+}
+
+.card,
+.sponsor-box,
+.panel {
+  background-color: #131c31;
+  border: 1px solid #1e293b;
+  border-radius: 14px;
+  padding: 20px;
+}
+
+.card h3,
+.sponsor-box h3,
+.panel h2 {
+  margin-bottom: 8px;
+  color: #38bdf8;
+}
+
+.card p,
+.sponsor-box p {
+  color: #cbd5e1;
+  font-size: 0.93rem;
+}
+
+.dash-container {
+  max-width: 960px;
+  margin: 24px auto;
+  padding: 0 20px 32px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.form-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 12px;
+}
+
+.input,
+.textarea,
+.file-input {
+  width: 100%;
+  background-color: #0b1020;
+  color: #f8fafc;
+  border: 1px solid #334155;
+  border-radius: 10px;
+  padding: 11px 14px;
+  font-size: 0.95rem;
+}
+
+.input {
+  flex: 1 1 220px;
+}
+
+.textarea {
+  min-height: 115px;
+  margin-top: 12px;
+  font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+  font-size: 0.88rem;
+}
+
+.file-label {
+  display: block;
+  margin-top: 14px;
+  font-size: 0.9rem;
+  color: #cbd5e1;
+}
+
+.file-input {
+  margin-top: 6px;
+  padding: 9px;
+}
+
+.status-text {
+  margin-top: 12px;
+  font-size: 0.9rem;
+  color: #38bdf8;
+}
+
+.error-text {
+  color: #f87171;
+}
+
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 14px;
+  margin-top: 14px;
+}
+
+.stat-box {
+  background-color: #0b1020;
+  border: 1px solid #1e293b;
+  border-radius: 12px;
+  padding: 16px;
+}
+
+.stat-label {
+  font-size: 0.82rem;
+  color: #94a3b8;
+}
+
+.stat-value {
+  font-size: 1.45rem;
+  font-weight: 700;
+  color: #f8fafc;
+  margin-top: 4px;
+}
+
+.insight-box {
+  margin-top: 16px;
+  background-color: rgba(56, 189, 248, 0.08);
+  border-left: 4px solid #38bdf8;
+  padding: 14px 16px;
+  border-radius: 8px;
+  color: #e2e8f0;
+  font-size: 0.94rem;
+}
+
+.table-wrap {
+  overflow-x: auto;
+  margin-top: 16px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.9rem;
+}
+
+th,
+td {
+  text-align: left;
+  padding: 10px 12px;
+  border-bottom: 1px solid #1e293b;
+}
+
+th {
+  color: #38bdf8;
+  background-color: #0b1020;
+}
+
+.footer {
+  text-align: center;
+  padding: 26px 16px;
+  color: #64748b;
+  font-size: 0.85rem;
+  border-top: 1px solid #1e293b;
+}
